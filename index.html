@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text to Image Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Convert text to image.</h2>
+        <p style="color:#555; margin-bottom: 12px;">ここに入力されたテキストが、画像として出力されます。</p>
+        <textarea id="textInput" placeholder="ここにテキストを入力してください"></textarea>
+        <div id="errorMsg" style="color: #d32f2f; min-height: 1.5em; margin-top: 4px;"></div>
+        <div style="text-align:center; margin-bottom: 8px;">
+            <button class="pattern-btn" data-design="1">パターン1</button>
+            <button class="pattern-btn" data-design="2">パターン2</button>
+            <button class="pattern-btn" data-design="3">パターン3</button>
+            <button class="pattern-btn" data-design="4">パターン4</button>
+        </div>
+        <div class="output">
+            <canvas id="outputCanvas" width="480" height="240"></canvas>
+            <div style="margin-top: 12px;">
+                <button id="downloadBtn" style="padding:8px 20px; font-size:1em; border-radius:4px; border:none; background:#1976d2; color:#fff; cursor:pointer;">画像をダウンロードする</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
